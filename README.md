@@ -1,26 +1,28 @@
-# 🤖 OpsPilot AI: Autonomous Incident Intelligence
+# 🤖 OpsPilot AI: Autonomous Incident Intelligence and Operations Copilot
 
 **OpsPilot AI** is an AI-powered operations copilot and incident intelligence platform designed for enterprise IT, database administration, and Site Reliability Engineering (SRE) teams. It bridges the gap between raw infrastructure telemetry and rapid root-cause remediation.
 
 ---
 
-## 🚀 Problem Statement & Motivation
-In modern enterprise environments (such as banking and government IT systems), infrastructure produces thousands of raw log lines and metric points every second. SREs and Database Administrators (DBAs) waste critical time sifting through noise (like connection pool spikes, ORA- errors, and deadlocks) rather than resolving core issues. 
+## 🛠️ Built with IBM Bob (AI Development Partner)
+This project was designed, architected, and built using **IBM Bob** as the primary AI development partner. IBM Bob assisted across the entire software development lifecycle:
+* **Architecture Planning:** Structuring the modular Python backend (`database.py`, `generator.py`, `analyzer.py`).
+* **Workflow & Code Generation:** Rapidly developing SQLite schemas and multi-tab Streamlit interface components (`app.py`).
+* **Debugging & Risk Logic:** Iteratively refining the anomaly detection engine to automatically prioritize database and infrastructure threats.
 
-**OpsPilot AI** automates this lifecycle by:
-1. **Ingesting & Simulating** real-time logs and system metrics.
-2. **Analyzing & Prioritizing** anomalies based on risk and severity levels.
-3. **Providing an AI Copilot** to interactively diagnose system health and recommend database/infrastructure fixes in plain language.
+---
+
+## 🚀 Problem Statement & Challenge Fit (Wildcard Challenge: Future of Work)
+Enterprise IT teams and database administrators waste critical hours sifting through noisy infrastructure logs (like ORA- errors, memory drops, and slow query spikes). **OpsPilot AI** automates this workflow, acting as an AI co-worker that transforms raw data into actionable decision intelligence.
 
 ---
 
 ## 🏗️ Technical Architecture & Tech Stack
-
-OpsPilot AI is built with a lightweight, highly modular, and production-ready Python stack:
-* **Backend Core:** Python, SQLite (for enterprise schema management)
-* **Data Processing & Simulation:** Pandas, NumPy, Datetime modules
-* **User Interface & Dashboard:** Streamlit (interactive web-based operations console)
-* **Environment & Config Management:** `python-dotenv` for secure secret management
+* **Development Partner:** IBM Bob
+* **Backend:** Python, SQLite
+* **Data Processing:** Pandas, Datetime simulation libraries
+* **Dashboard & UI:** Streamlit
+* **Version Control:** Public GitHub Repository
 
 ---
 
